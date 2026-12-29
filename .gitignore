@@ -1,0 +1,16 @@
+# Rust build artifacts & build scripts
+/target/
+/dist/
+/build-dist.ps1
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
